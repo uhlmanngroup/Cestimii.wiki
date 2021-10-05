@@ -1,0 +1,2 @@
+# Difference between methods that end with "_ocg" and "_pointcloud"
+Both methods output the same; the difference is in the input. Methods ending with "_ocg" expect (relaxed or strict) occupancy grids (for help, which one you need, see below).
